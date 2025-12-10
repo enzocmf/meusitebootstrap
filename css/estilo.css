@@ -1,0 +1,28 @@
+
+/* estilo.css - customizações além do Bootstrap */
+body {
+  padding-top: 70px;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+.header-hero {
+  background: linear-gradient(90deg, rgba(0,123,255,0.08), rgba(0,123,255,0.02));
+  padding: 60px 0;
+}
+.logo {
+  height: 48px;
+}
+.card-product img {
+  object-fit: cover;
+  height: 220px;
+}
+.team-photo {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+footer {
+  background: #f8f9fa;
+  padding: 20px 0;
+  margin-top: 40px;
+}
